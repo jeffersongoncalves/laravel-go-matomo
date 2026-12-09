@@ -2,6 +2,10 @@
 
 # Laravel Go Matomo
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-matomo?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-matomo/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-matomo/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-matomo/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-matomo?style=flat-square)](LICENSE.md)
+
 [Matomo tracking code](https://matomo.org) for [Laravel for Go](https://laravel.com/go), with its settings stored in the database: change them without a deploy.
 
 Go port of [jeffersongoncalves/laravel-matomo](https://github.com/jeffersongoncalves/laravel-matomo). The settings live in the same `settings` rows (group `matomo`), through [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a PHP app and a Go app can share them.
